@@ -1,0 +1,7 @@
+2026-04-08T07:50:27.824+01:00  WARN 31048 --- [nextlearn] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h33m18s467ms978µs600ns).
+2026-04-08T09:53:19.042+01:00  WARN 31048 --- [nextlearn] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.PoolBase          : HikariPool-1 - Failed to validate connection com.mysql.cj.jdbc.ConnectionImpl@4f41b6d6 (No operations allowed after connection closed.). Possibly consider using a shorter maxLifetime value.
+2026-04-08T15:39:25.837+01:00  INFO 31048 --- [nextlearn] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-08T15:39:25.932+01:00  INFO 31048 --- [nextlearn] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-04-08T15:39:25.992+01:00  INFO 31048 --- [nextlearn] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-08T15:39:26.099+01:00  INFO 31048 --- [nextlearn] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-04-08T15:39:26.118+01:00  INFO 31048 --- [nextlearn] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
